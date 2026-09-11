@@ -1,22 +1,29 @@
-### Hi, I'm Santhosh 👋
+### Santhosh Narayanan
 
-I'm an **AI Orchestration Architect**. For about a decade I've worked on systems that people can understand, trust, and confidently evolve.
+I live in Chennai and work as an engineer. I love simplicity and clarity over noise, and I keep going with the flow.
 
-Lately I've been focused on a simple idea: **AI doesn't replace good engineering — it lowers the barrier so more people can make meaningful contributions.** I care less about any single clever solution and more about the practices and guardrails that let a whole team move well together.
+I value slow growth and craft. I look for the deeper meaning in a problem, and I would rather reach the truth than a quick answer. Complexity creates confusion and distraction. Simplicity gives clarity.
 
-### How I try to work
+### How I work
 
-- **Find the opportunity** the current system is missing before proposing a solution.
-- **Understand until it's obvious** — keep going until the problem is completely clear.
-- **Design for people** — systems others can reason about, not just run.
-- **Simplify until it fits in your head.**
-- **Prove the outcome** — show measurable value before expanding.
+- I start from what the system actually shows, not from what anyone remembers about it.
+- I keep going until the problem is clear, rather than until something passes.
+- I say what I checked, what I observed, and where I stopped.
+- I keep it simple enough to fit in your head.
 
-### What I'm building
+### Clover
 
-**[AI Orchestration Framework](https://github.com/santhoshsathish94/ai-orchestration-framework)** — a practical, open framework for building reliable, governed, AI-assisted engineering workflows. It tries to capture what actually works when teams bring AI into real delivery, and it's written to grow through feedback and shared experience. Ideas, critique, and contributions are genuinely welcome.
+**Context → Direction → Execution → Outcome → Growth**
 
-### Tools I reach for
+[Clover](https://cloverframework.com/) is a way of working with System, Human and AI to produce meaningful outcomes. The system is the reality; the human and AI are the actors in it.
+
+None of it is a new way of working. Every system that worked has worked this way. What I kept seeing was accountability going missing once AI carried the work — a model can do the job, report that it worked, and hold nothing when it did not. Clover puts accountability back with the named human who directs the work, and gives AI a place inside the cycle as one of its actors.
+
+It is not software. There is nothing to install and nothing to replace; it sits on top of how you already work. Clover came out of doing ordinary work and paying attention to it long enough to notice which leaf was missing.
+
+A way of working that only one person understands does not change how a team works. That is why it is written down and open — [cloverframework.com](https://cloverframework.com/) · [clover-framework](https://github.com/santhoshsathish94/clover-framework) — and why every claim on it says what was checked, what was observed and where it stopped, including the parts that are unfinished.
+
+### What I work with
 
 `.NET` · `C#` · `React` · `Next.js` · `TypeScript` · `GraphQL` · `SQL Server` · `Azure` · `Kubernetes` · `Docker`
 
